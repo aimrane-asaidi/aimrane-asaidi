@@ -17,7 +17,7 @@ Most of what I build is for other people. The code belongs to my clients and the
 | **Hair salon website** · private | Website for a salon with three locations in Marrakech: animated intro, WhatsApp booking, directions, local SEO | Next.js, React, TypeScript, Tailwind CSS |
 | **[Digital Bridge](https://digitalbridge-agency.vercel.app)** | My agency's website in English, French and Arabic (right to left), with lead and review forms | Next.js, TypeScript, Supabase, Tailwind CSS |
 | **Instagram reply bot** · private | Answers keyword comments on the agency's account automatically | Cloudflare Workers, Instagram Graph API |
-| **[Mockup Master](https://github.com/aimrane-asaidi/MOCKUP-MASTER-)** · public | Places a product image on ready-made mockup templates | React, TypeScript, Vite, Gemini API |
+| **Mockup Master** · private | Places a product image on ready-made mockup templates | React, TypeScript, Vite, Gemini API |
 
 ### How I like to work
 
